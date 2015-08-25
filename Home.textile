@@ -1,4 +1,5 @@
 Welcome to the democratic-resolution wiki!
+When the request of placing VMs in the server, three logic module advise three kinds of strategy. Then the network controller uses the voting methods to choose one strategy and then waits for the next request.
 
 **拓扑**
 big topo: 1-8-16-128
